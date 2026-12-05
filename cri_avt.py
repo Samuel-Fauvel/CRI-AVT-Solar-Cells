@@ -22,7 +22,8 @@ Usage
 The input file only needs two numeric columns: wavelength (nm) and the measured
 value. See README.md for details.
 
-Author: Samuel Fauvel. Calculations rely on colour-science
+Author: Samuel Fauvel (CEA). MIT licence, see LICENSE.
+Calculations rely on colour-science
 (https://www.colour-science.org).
 """
 

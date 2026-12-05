@@ -144,3 +144,12 @@ points and 1e-6 in AVT on the example.
   one-line CSV summary, command-line options, tests.
 * AM1.5G now covers 280-4000 nm (ASTM G173-03) instead of 400-800 nm, so colour
   calculations no longer extrapolate the solar spectrum.
+
+## Licence
+
+MIT licence, see [LICENSE](LICENSE): anyone may use, modify and redistribute
+the code, provided the copyright notice is kept. Copyright CEA, author
+Samuel Fauvel.
+
+The AM1.5G reference spectrum in `data/` is the ASTM G173-03 data published by
+NREL and is not covered by this licence.
